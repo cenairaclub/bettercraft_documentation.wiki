@@ -45,6 +45,7 @@ This is the info of the Dirt. I will explain all the sections in the Data Tables
   - Footstep sound when you walk on this block. I didn't use Physics Material and Surface Type. Because it has a **limit** and its not so easy to work with.
 
 - Item Health
+  - It effects the breaking time.
   - You can calculate **breaking time** according to these values:
   - Default value -> Each hit: health point -1
   - Player can hit per 0.25 seconds (1 second = 4 hits)
