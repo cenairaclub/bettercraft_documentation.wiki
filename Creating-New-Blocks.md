@@ -60,8 +60,10 @@ This is the info of the Dirt. I will explain all the sections in the Data Tables
   - If you just want to change default (for some blocks), you don't need to add "Items on Hand" item, just leave the array empty
 
     - Can Break
-      - dddd
+      - Is this block breakable with holding this item? (For example , 7th "Items on Hand" is golden pickaxe, then 7th break info belongs to it.)
     - Loot Drop
+      - Can drop a loot?
     - Loot Drop Self
+      - Drops iteslf as loot.
     - Add Item Health To Each Damage
     - Loot Types & Drop Rates
