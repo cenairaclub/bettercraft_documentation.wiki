@@ -66,4 +66,8 @@ This is the info of the Dirt. I will explain all the sections in the Data Tables
     - Loot Drop Self
       - Drops iteslf as loot.
     - Add Item Health To Each Damage
+      - Overrides the default damage.
     - Loot Types & Drop Rates
+      - Loot drops and percentage as drop rate. 100 -> Always drop, 0 -> Never drop
+
+TODO - NOT FINISHED
