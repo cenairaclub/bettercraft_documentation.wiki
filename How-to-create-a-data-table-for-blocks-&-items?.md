@@ -1,5 +1,3 @@
-## How to create a data table for blocks & items?
-
 ### Select Miscellaneous -> Data Table
 
 <img width="518" height="434" alt="image" src="https://github.com/user-attachments/assets/ba078f4a-8c6c-4d87-a6ad-23f924a407dc" />
