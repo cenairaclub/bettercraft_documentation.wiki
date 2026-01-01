@@ -1,4 +1,4 @@
-This is the info of the Dirt.
+This is the info of the Dirt. I will explain all the sections in the Data Tables for the Blocks.
 
 <img width="547" height="830" alt="image" src="https://github.com/user-attachments/assets/1bc5cee1-9bbd-461a-be3d-88f20ba471a6" />
 
@@ -34,3 +34,18 @@ This is the info of the Dirt.
 - Sound While Break
   - Sound Base option for breaking, digging sound. System plays sound every 0.25 seconds. You can change it in **AC_PlayerComponent -> DurationBetweenHits**
   - If you want to give a time longer than 0.9, then you have to change the **Turn Into Instance Delay** in the **BP_IndividualEntity**. Or you can't break any blocks 😄 
+
+- Sound When Broke
+  - Spawns this sound as an **extra** for the last hit.
+
+- Sound Loot
+  - System spawns a BP_Loot when you break a block. And if you collect a BP_Loot, then you hear this sound.
+
+- Sound Footstep
+  - Footstep sound when you walk on this block. I didn't use Physics Material and Surface Type. Because it has a **limit** and its not so easy to work with.
+
+- Item Health
+  - You can calculate **breaking time** according to these values:
+  - Default value -> Each hit: health point -1
+  - Player can hit per 0.25 seconds (1 second = 4 hits)
+  - 2.5 health -> 3 hit
