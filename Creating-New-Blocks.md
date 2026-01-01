@@ -19,6 +19,11 @@ This is the info of the Dirt.
   - This two numbers represents the **minimum** and **maximum** scale for the foliage meshes. Grass, cactus, flower etc.
 
 - Collision Enabled
-  - Collision setting of the mesh. Options are the default unreal engine options:
+  - Collision setting of the mesh.
+  - Options are the default unreal engine options:
 <img width="381" height="117" alt="image" src="https://github.com/user-attachments/assets/924f297e-7ef0-4f0a-9fa7-385d04a064d7" />
 
+- Collision Response to Channel
+  - Collision responses to channels.
+  - For example if you want your mesh not to collide with the player:
+<img width="544" height="264" alt="image" src="https://github.com/user-attachments/assets/29a4d988-961b-4984-9136-cfd79f6ebfc1" />
