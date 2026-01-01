@@ -27,3 +27,10 @@ This is the info of the Dirt.
   - Collision responses to channels.
   - For example if you want your mesh not to collide with the player:
 <img width="544" height="264" alt="image" src="https://github.com/user-attachments/assets/29a4d988-961b-4984-9136-cfd79f6ebfc1" />
+
+- Collision Object Type
+<img width="130" height="194" alt="image" src="https://github.com/user-attachments/assets/b43cc507-0b6f-42b5-92d3-284c4a859a91" />
+
+- Sound While Break
+  - Sound Base option for breaking, digging sound. System plays sound every 0.25 seconds. You can change it in **AC_PlayerComponent -> DurationBetweenHits**
+  - If you want to give a time longer than 0.9, then you have to change the **Turn Into Instance Delay** in the **BP_IndividualEntity**. Or you can't break any blocks 😄 
