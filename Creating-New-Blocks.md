@@ -54,4 +54,7 @@ This is the info of the Dirt. I will explain all the sections in the Data Tables
 - Items On Hand & Item on Hand Breaks infos of
   - This two variables determines the brekaing infos according to items that player holds.
 <img width="430" height="337" alt="image" src="https://github.com/user-attachments/assets/2b736f16-cd81-4483-86e3-60d7f2e85762" />
-  - If you add 1 (or more) break info to the list, the system takes the first element for anything that doesnt exist in the list, so it will be the default info. So, you can leave first Items on Hand entry empty.
+
+  - If you add 1 (or more) break info to the list, the system takes the first element for anything that doesnt exist in the list, so it will be the default info. So, you can leave first "Items on Hand" entry empty.
+  - If you don't add any elements to the list, the structure's (F_BreakInfo) defaults will be used. So if you want to change the defaults for All the blocks, search for F_BreakInfo in the content browser, and change the defaults.
+  - If you just want to change default (for some blocks), you don't need to add "Items on Hand" item, just leave the array empty
