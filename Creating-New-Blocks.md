@@ -58,3 +58,10 @@ This is the info of the Dirt. I will explain all the sections in the Data Tables
   - If you add 1 (or more) break info to the list, the system takes the first element for anything that doesnt exist in the list, so it will be the default info. So, you can leave first "Items on Hand" entry empty.
   - If you don't add any elements to the list, the structure's (F_BreakInfo) defaults will be used. So if you want to change the defaults for All the blocks, search for F_BreakInfo in the content browser, and change the defaults.
   - If you just want to change default (for some blocks), you don't need to add "Items on Hand" item, just leave the array empty
+
+    - Can Break
+      - dddd
+    - Loot Drop
+    - Loot Drop Self
+    - Add Item Health To Each Damage
+    - Loot Types & Drop Rates
