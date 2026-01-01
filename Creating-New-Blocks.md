@@ -50,3 +50,8 @@ This is the info of the Dirt. I will explain all the sections in the Data Tables
   - Default value -> Each hit: health point -1
   - Player can hit per 0.25 seconds (1 second = 4 hits)
   - 2.5 health -> 3 hit
+
+- Items On Hand & Item on Hand Breaks infos of
+  - This two variables determines the brekaing infos according to items that player holds.
+<img width="430" height="337" alt="image" src="https://github.com/user-attachments/assets/2b736f16-cd81-4483-86e3-60d7f2e85762" />
+  - If you add 1 (or more) break info to the list, the system takes the first element for anything that doesnt exist in the list, so it will be the default info. So, you can leave first Items on Hand entry empty.
