@@ -1,6 +1,6 @@
 
 - Known Issues: 
-	- trees spawning in trees
+	✅ trees spawning in trees
 	- crafting disabled
 	- i cant break the actors
 	- liquid 
