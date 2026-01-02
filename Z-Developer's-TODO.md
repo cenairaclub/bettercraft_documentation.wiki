@@ -1,6 +1,7 @@
 
 - Known Issues: 
 	- ✅trees spawning in trees
+	- ✅missing chunk problem 🎉🥳🎉
 	- crafting disabled
 	- i cant break the actors
 	- liquid 
