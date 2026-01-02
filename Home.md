@@ -5,9 +5,9 @@ Welcome to the **BetterCraft Documentation**!
 
 > [!CAUTION]
 > ## Before open the project
-> Download these plugins (Necessary plugins for BetterCraft to work.)
-> - [Fast Noise Generator](https://www.fab.com/listings/c1d444fc-54cc-4f11-8a4a-c0c41112a321)
-> - [Blueprint File SDK](https://www.fab.com/listings/9020eef3-f598-473d-9964-84ad507002be)
+> Download this plugin (Necessary plugin for BetterCraft to work)
+> - [Noise Plugin for BetterCraft](https://www.fab.com/listings/ba312654-eeb7-4e7e-9c8d-e61effec4762)
+> If the link doesn't work, let me know.
 
 ## Useful Links
 - [Fab Product Link](https://www.fab.com/listings/7c36c2f2-6456-4dcf-b64d-ceb90296e313)
