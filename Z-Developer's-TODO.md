@@ -47,6 +47,8 @@
 ✅ Biome blending
 
 ✅ Optimization improvements
+  - Chunk size changed to 12x12 (not 16x16) You can change it with a variable called 
+  - 
 
 ✅ Underground Layers
 
