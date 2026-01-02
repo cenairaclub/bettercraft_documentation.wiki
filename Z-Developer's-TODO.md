@@ -14,7 +14,12 @@
 
 ◻ Crafting Editor
 
-◻ Liquid is broken, fix it
+- Known Issues: 
+	- trees spawning in trees
+	- crafting disabled
+	- i cant break the actors
+	- liquid 
+
 
 ◻ More liquid meshes, so better liquids
 
