@@ -47,8 +47,8 @@
 ✅ Biome blending
 
 ✅ Optimization improvements
-  - Chunk size changed to 12x12 (not 16x16) You can change it with a variable called 
-  - 
+  - Chunk size changed to 12x12 (not 16x16) You can change it with a variable called ChunkSize_CHANGE_THIS in BP_WorldGenerator
+  - HISM Process changed a bit, now im adding instances with batch.
 
 ✅ Underground Layers
 
