@@ -1,3 +1,10 @@
+
+- Known Issues: 
+	- trees spawning in trees
+	- crafting disabled
+	- i cant break the actors
+	- liquid 
+
 ◻ Better documentation -> Github Wiki
 
 ◻ Breaking The Actors
@@ -13,13 +20,6 @@
 ◻ Crafting Table
 
 ◻ Crafting Editor
-
-- Known Issues: 
-	- trees spawning in trees
-	- crafting disabled
-	- i cant break the actors
-	- liquid 
-
 
 ◻ More liquid meshes, so better liquids
 
