@@ -1,0 +1,1 @@
+* Musics shouldn't be on loop.
