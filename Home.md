@@ -3,7 +3,7 @@ Welcome to the **BetterCraft Documentation**!
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/a449c553-1e3e-452e-bc5a-d80d2377f6f8" />
 
 > [!CAUTION]
-> ## This documentation only covers UE 5.7+
+> ## This documentation only covers UE 5.7 and later
 > For previous version -> [Old Documentation Link](https://docs.google.com/document/d/1JaGsnpJwLD1yR7Hdn7yU_kdh4ouvke3jx-7qCZI4FcI/edit?usp=sharing)
 
 > [!CAUTION]
