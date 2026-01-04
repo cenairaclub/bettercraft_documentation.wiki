@@ -6,7 +6,7 @@
 	- crafting disabled
 	- i cant break the actors
 	- liquid 
-	- **IMPORTANT** - Sometimes worlds can't be opened. If you play a lot etc. i guess
+	- **IMPORTANT** - If you go far away in a world, this makes the world unplayable.
 
 ◻ Better documentation -> Github Wiki
 
