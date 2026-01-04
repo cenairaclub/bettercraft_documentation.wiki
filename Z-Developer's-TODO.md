@@ -1,7 +1,7 @@
 
 - Known Issues: 
 	- ✅trees spawning in trees
-	- Foliage drops 2 same loot
+	- ✅ Foliage drops 2 same loot
 	- ✅missing chunk problem 🎉🥳🎉
 	- crafting disabled
 	- i cant break the actors
