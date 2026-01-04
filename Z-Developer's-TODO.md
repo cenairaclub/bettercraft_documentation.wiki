@@ -6,7 +6,7 @@
 	- crafting disabled
 	- i cant break the actors
 	- liquid 
-	- ✅ [FIXED] **IMPORTANT** - If you go far away in a world, this makes the world unplayable.
+	- ✅ [BUG FIXED] **IMPORTANT** - If you go far away in a world, this makes the world unplayable.
 
 ◻ Better documentation -> Github Wiki
 
