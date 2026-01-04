@@ -6,7 +6,7 @@
 	- crafting disabled
 	- i cant break the actors
 	- liquid 
-	- **IMPORTANT** - Sometimes worlds can't be opened
+	- **IMPORTANT** - Sometimes worlds can't be opened. If you play a lot etc. i guess
 
 ◻ Better documentation -> Github Wiki
 
