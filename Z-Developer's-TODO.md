@@ -33,6 +33,8 @@
 
 ◻ Multiplayer support - try to do with an optimized way
 
+✅ Custom Stencil support added
+
 ✅ Settings Menu
 
 ✅ Sound classes
