@@ -82,3 +82,19 @@ This is the info of the Dirt. I will explain all the sections in the Data Tables
 
 * Particle Mesh Override
     - If this is empty, the system uses the Static Mesh (SM) entry of this block / item. If SM is empty too, then uses SM_Mesh_Block mesh as default.
+
+* Item Icon
+    - The icon of the item 😄  If it doesnt exist, system writes the name on the item slot.
+
+* Block Name To Show
+    - Translatable name of the block.
+
+* Liquid Info
+    - I forgot this setting. I have to dig the system. **TODO - LIQUID**
+
+* Can Liquid Break
+    - If a liquid wants to step on this block, can it break this block? Like a grass etc.
+
+* Custom Stencil
+    - If this is -1, means Render Custom Depth disabled. A Setting for post processing.
+    - In the dreamland biome, i added two post processing materials, and i made the blocks's custom stencil 1, so it looks very different.
