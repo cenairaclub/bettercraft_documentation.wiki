@@ -47,11 +47,11 @@ This is a info of a biome called Desert.
 * Biome Musics
     -  Adds these musics to playlist. If "Dont Play Default Musics" is true, and this list is empty, then no music plays at this biome.
 
-* 
-    -  
+* Ambient Sound
+    -  Ambient sound plays in a loop when the player in this biome.
 
-* 
-    -  
+* Override Post Process
+    -  Overrides the post process with the next Post Process settings variable.
 
-* 
-    -  
+* Biome PostProcess
+    -  If "Override Post Process" is true, the system uses this post process in the world's post process volume.
