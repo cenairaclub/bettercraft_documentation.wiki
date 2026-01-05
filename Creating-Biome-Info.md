@@ -1,4 +1,3 @@
-# Creating Biome Info
 Create a new **Data Table** with structure of **F_Biome**. Or just copy a DT_Biome_... (DT_Biome_Earth etc.)
 
 This is a info of a biome called Desert.
