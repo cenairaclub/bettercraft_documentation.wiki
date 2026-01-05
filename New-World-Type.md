@@ -22,10 +22,30 @@ This is a info of a biome called Desert.
     -  This setting determines which block starts which depth. For example, this array may be 5 10 15 70. And previous array may be Sand, Stone, Dirt, Bedrock.
 
 * Foliage Rows
-    -  
+    -  This entry can be filled by F_BlockInfo or F_ProceduralInfoContainer
+    - If you select a F_BlockInfo data table: it works. But if you select F_ProceduralInfoContainer, you must start the name with "Tree_" keyword. For example: Tree_Snow_1, Tree_2 etc.
+    - You can follow these tutorials: [How to Add a Tree In BetterCraft](https://youtu.be/DbhLc2DpucY?si=K3vbQGDP44zh2aEH) and [In-Game Structure Build](https://youtu.be/Ib20iQB3yjs?si=prxt1bGcOl17vllR)
 
-* 
-    -  
+* Foliage Spawn Density
+    -  These numbers are added together, and each is given one spawn opportunity equal to the space it occupies in the pool of numbers.
+
+* Mobs_Rows
+    -  Calculating the mobs to spawn in a chunk, its NOT WORKING at the moment.
+
+* Mobs Spawn In Chunk Possibility
+    -  1 Means spawn in every chunk. 0 means no spawn.
+
+* Biome Foliage Density
+    -  Determines how many foliage will be placed. 0 Means no foliage, 1 means fully covered with foliage.
+
+* Biome Spawn Rate
+    -  Determines which biome will be more, or less. Calculating like the foliage.
+
+* Dont Play Default Musics
+    -  Prevents to play the default musics on this biome. Default musics determined by AC_PlayerComponent's DEFAULT_MUSICS variable.
+
+* Biome Musics
+    -  Adds these musics to playlist. If "Dont Play Default Musics" is true, and this list is empty, then no music plays at this biome.
 
 * 
     -  
