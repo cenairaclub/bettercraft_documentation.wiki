@@ -10,7 +10,7 @@ in the DT_WorldTypes, you can add new world types (or delete) from the world cre
     -  Applies the gravity scale to player's character movement component.
 
 * Place as Water
-    -  This is temporarily empty. I want to focus other improvements of BetterCraft. Liquids currently not working but you can still select a liquid type so the generator will place the liquid as before. For better looking. (January 05 2026)
+    -  This is the natural water / liquid of the world.
 
 * Name to Show
     -  This is the name of the world type in this list:
