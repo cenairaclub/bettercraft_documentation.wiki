@@ -6,3 +6,4 @@
 * About World Types
     - [Creating Biome Info](https://github.com/cenairaclub/bettercraft_documentation/wiki/Creating-Biome-Info)
     - [Finishing a New World Type](https://github.com/cenairaclub/bettercraft_documentation/wiki/Adding-New-World-Type-to-the-List)
+* [Notes](https://github.com/cenairaclub/bettercraft_documentation/wiki/Notes)
