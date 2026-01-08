@@ -14,6 +14,8 @@
 
 ◻ Mobs and Enemies
 
+◻ Biome based height map
+
 ◻ Multiblocked procedural buildings or actors or foliage
 
 ◻ Crafting
