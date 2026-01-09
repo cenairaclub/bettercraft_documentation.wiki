@@ -6,6 +6,7 @@
 	- crafting disabled
 	- i cant break the actors
 	- liquid 
+
 	- ✅ [BUG FIXED] **IMPORTANT** - If you go far away in a world, this makes the world unplayable.
 
 ◻ Better documentation -> Github Wiki
@@ -15,6 +16,8 @@
 ◻ Mobs and Enemies
 
 ◻ Biome based height map
+ * Not smooth
+ * Infinite underground puts block when you break a block on ground
 
 ◻ Multiblocked procedural buildings or actors or foliage
 
