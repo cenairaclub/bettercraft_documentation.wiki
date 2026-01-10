@@ -6,18 +6,15 @@
 	- crafting disabled
 	- i cant break the actors
 	- liquid 
-
 	- ✅ [BUG FIXED] **IMPORTANT** - If you go far away in a world, this makes the world unplayable.
 
 ◻ Better documentation -> Github Wiki
 
 ◻ Consumables
 
-◻ Mobs and Enemies
+◻ Loading process of player buildings is not optimized
 
-◻ Biome based height map
- * Not smooth
- * Infinite underground puts block when you break a block on ground
+◻ Mobs and Enemies
 
 ◻ Multiblocked procedural buildings or actors or foliage
 
@@ -33,7 +30,7 @@
 
 ◻ More liquid meshes, so better liquids
 
-◻ Underground cave system - try to do with an optimized way
+❌ Underground cave system - Biome based Height map
 
 ◻ Multiplayer support - try to do with an optimized way
 
