@@ -6,7 +6,7 @@ This is the info of the Dirt. I will explain all the sections in the Data Tables
 ***
 
 * Actor Class Optional
-  - This skips the default mesh (HISM) things and spawns an actor for the block.
+  - This skips the default mesh (HISM) things and spawns an actor for the block. Currently WIP (Work in progress)
 
 * SM (Static Mesh)
   - This is the Static Mesh for the block.
