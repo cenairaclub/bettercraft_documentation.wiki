@@ -10,8 +10,7 @@ Welcome to the **BetterCraft Documentation**!
 > ## Before open the project
 > Download this plugin (Necessary plugin for BetterCraft to work)
 > - [Noise Plugin for BetterCraft](https://www.fab.com/listings/248919af-4e73-4b5b-b240-da050bcff239)
->
-> If the link doesn't work, let me know.
+> - [Github link of the Plugin](https://github.com/cenairaclub/NoiseGeneratorForBetterCraft)
 
 ## Useful Links
 - [Fab Product Link](https://www.fab.com/listings/7c36c2f2-6456-4dcf-b64d-ceb90296e313)
